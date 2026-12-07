@@ -124,7 +124,7 @@
 | 2022.11.06 | [赔钱机场](https://xn--mes358aby2apfg.com/#/register?code=e3c70bPe) | 直连 | 0.01 & 1 | 2.99 / 500 GB | 18.90 / 1000 GB | Null | Null |
 | 2022.12.07 | [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=ziP4woeh) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 19.88 / 1000 GB | Null | Null |
 | 2023.02.03 | [自由猫](https://us.freecat.cloud/register?code=8S3V1vsr)<br>🔒 | 中转 | 1 | 12.00 / 100 GB | 65.00 / 500 GB | Null | 8 折<br>`FREECAT`<br>所有套餐可用<br>限用一次<br>长期有效 |
-| 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A`<br>📜 | 中转 | 1 | 20.00 / 200 GB | Null | Null | 7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
+| 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A` | 中转 | 1 | 20.00 / 200 GB | Null | Null | 7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
 | 2023.09.12 | [M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
 | 2024.03.01 | [兔兔云](https://www.tutuyun.uk/auth/register?code=QKEtXiLs) | 中转 | 1 | 11.88 / 140 GB | 18.00 / 60 GB | 12 hours | Null |
 | 2024.07.18 | [FlyBit](https://goflybit.com/register?code=HpHWTZX1)<br>`*A`<br>📜 | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
@@ -138,8 +138,6 @@
 
 📜 附加说明：
 
-- 蜂窝云：
-     - 在导入订阅链接时，如果你所使用的代理工具是 `V2rayN` 或 `V2rayNG`，那么，需要导入两个链接才能获取所有直连节点，即官网的“复制 V2ray 订阅”和“复制 V2ray-VLESS 订阅”。电脑端的 `v2rayN` 自带合并多个订阅链接的功能，首先，在“url”旁边的输入框填上其中一个订阅链接，之后，点击输入框旁边的“三个点”（版本如果极其老旧则没有这个功能，建议更新至新版本），会弹出一个新的输入框，在这个新的输入框中填上另一个链接即可（若想合并三个及以上的链接，则用“英文的逗号”隔开这些链接）。当然，也可以分别导入两个链接，当成两个“分组”。而移动端的 `V2rayNG` 截至目前（2026.04.13）的最新版本（`v2.0.18`）仍不支持该功能，只能分别导入。
 - M78星云：
      - 目前订阅链接依然能导入少量节点，但大概率完全不可用或体验较差。若想购买该机场，只推荐使用其客户端。
 - FlyBit：
