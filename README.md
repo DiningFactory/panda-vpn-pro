@@ -19,6 +19,8 @@
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🗓️ 2026.12.01 🗓️ 从 10 月底开始，GFW 封锁的力度和频率变得格外强，当时恰逢五中全会，因此多数人猜测可能与该会议有关，然而直至 11 月中旬的 APEC 峰会结束之后，情况仍旧没有改善，因此我认为可将这种强度视为常态化了，或者说，当作是墙的又一次迭代进化。但没必要太紧张，毕竟墙会不断升级本就是意料之中的。只要路没堵死，就没什么大不了的。<br>
 </details>
 
+ - 🗓️ 2026.12.15 🗓️ `念云` 的用户请注意，该机场目前大部分节点都被墙了，近个别 `IPv6` 的节点可用，暂无跑路风险，无需过度担心，等待修复即可。此通知将于恢复后删除。
+
 ---
 
 📢 **次要通知**：此部分主要用于存放“相对不太重要”但又需要“长期保留”的通知，以减少其对“重要通知”的干扰。
@@ -141,7 +143,7 @@
 | 2025.03.07 | [ofoNET](https://ofotw.org/#/register?code=q3kx6Xt9)<br>`*AX` | 中转 | 1 | 12.87 / 150 GB | Null | Null | Null |
 | 2025.03.18 | [良心云](https://xn--9kqz23b19z.com/#/register?code=61Ysg3dm) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 21.00 / 1000 GB | Null | Null |
 | 2026.03.06 | [卡皮巴拉](https://www.kapi-net.com/register?code=ajPrEws2)<br>`A`<br>📜 | 直连<br>+ | 0.2 & 1 | 12.90 / 80 GB | 49.80 / 150 GB | Null | Null |
-| 2026.03.16 | [念云](https://xnyun.wiki/#/register?code=XolDyb7C) | 直连<br>+ | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.6 折<br>`1212`<br>月付，季付套餐可用<br>12.25 前有效 |
+| 2026.03.16 | 🟨<br>[念云](https://xnyun.wiki/#/register?code=XolDyb7C) | 直连<br>+ | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.6 折<br>`1212`<br>月付，季付套餐可用<br>12.25 前有效 |
 | 2026.05.01 | [happy猫](https://aaa.happymao.cat/#/register?code=jj7YELQj)<br>`*A`<br>🔥🔥 | 中转 | 1 | 9.90 / 200 GB | 19.90 / 200 GB | Null | Null |
 
 📜 附加说明：
