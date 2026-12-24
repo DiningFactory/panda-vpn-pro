@@ -179,7 +179,7 @@
 | 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A` | 中转 | 1 | 20.00 / 200 GB | 40.00 / 210 GB | Null | 6.8 折<br>`XMAS2026`<br>所有套餐可用<br>1.10 前有效<br><br>7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
 | 2023.09.12 | 🟨<br>[M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
 | 2024.03.01 | [兔兔云](https://www.tutuyun.uk/auth/register?code=QKEtXiLs) | 中转 | 1 | 11.88 / 140 GB | 18.00 / 60 GB | 12 hours | Null |
-| 2024.07.18 | [FlyBit](https://flybit.vip/register?code=HpHWTZX1)<br>`*A`<br>📜 | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
+| 2024.07.18 | [FlyBit](https://flybit.vip/register?code=HpHWTZX1)<br>`*A` | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
 | 2024.12.02 | [飞喵云](https://www.fmyun.top/#/register?code=P0x5UOU4)<br>`*A` | 中转 | 0.5 & 1 | 9.88 / 100 GB | 25.00 / 100 GB | Null | 75 折<br>`FESTIVE2026`<br>所有套餐可用<br>1.2 前有效 |
 | 2025.03.07 | [ofoNET](https://ofotw.org/#/register?code=q3kx6Xt9)<br>`*AX` | 中转 | 1 | 12.87 / 150 GB | Null | Null | Null |
 | 2025.03.18 | [良心云](https://xn--9kqz23b19z.com/#/register?code=61Ysg3dm) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 21.00 / 1000 GB | Null | Null |
@@ -191,8 +191,6 @@
 
 - M78星云：
      - 目前订阅链接依然能导入少量节点，但大概率完全不可用或体验较差。若想购买该机场，只推荐使用其客户端。
-- FlyBit：
-     - 对 `V2rayN` 适配不佳，将订阅链接导入到该软件后，所有节点都会处于不可用的状态，解决方案如下：双击节点 --> 勾选“跳过证书验证（Allow Insecure）”，之后就能使用（注意，内核需要使用 `Sing-Box` ，不能使用 `Xray`）。然而，这个解决方案的用户体验很差，因为所有节点都需要重复上述步骤，并且每次更新订阅后，依旧需要重复该步骤，极其麻烦。即使只使用部分节点，那也是相当繁琐。更推荐的方案：① 更换其他代理软件。② 使用官方的客户端（注：部分高倍率节点只在客户端中提供）。③ 选择其他机场。
 - 卡皮巴拉：
      - 刚购买时，只能获取到少量节点（类似所谓“内鬼组”），大约使用 3 天后才能获取到所有节点。注：必须是正常使用，纯闲置大概率仍会待在内鬼组。如果想将其作为备用机场，建议先用一段时间，等获取到所有节点后再闲置。但是，脱离内鬼组后，如果闲置时间过长，也许会再次被分配到内鬼组。（注：这点只是我个人的猜测，具体策略不得而知。毕竟，机场主不可能公开防内鬼策略，否则就没有效果了）。介意者勿买。
 - 念云：
