@@ -174,7 +174,7 @@
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 2020.04.22 | [次元雲](https://ciyy.one/#/register?code=tsL8Me6h)<br>`A` | 中转 | 1 | 17.00 / 158 GB | 125.00 / 520 GB | Null | Null |
 | 2022.11.06 | [赔钱机场](https://xn--mes358aby2apfg.com/#/register?code=e3c70bPe) | 直连 | 0.01 & 1 | 2.99 / 500 GB | 18.90 / 1000 GB | Null | 7 折<br>`恭喜通过2026`<br>所有套餐可用<br>1.3 前有效 |
-| 2022.12.07 | [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=ziP4woeh) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 19.88 / 1000 GB | Null | Null |
+| 2022.12.07 | [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=ziP4woeh) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 19.88 / 1000 GB | Null | 8 折<br>`New Year's Day Welfare Shopping`<br>所有套餐可用<br>1.5 前有效 |
 | 2023.02.03 | [自由猫](https://us.freecat.cloud/register?code=8S3V1vsr)<br>🔒 | 中转 | 1 | 12.00 / 100 GB | 65.00 / 500 GB | Null | 8 折<br>`FREECAT`<br>所有套餐可用<br>限用一次<br>长期有效 |
 | 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A` | 中转 | 1 | 20.00 / 200 GB | 40.00 / 210 GB | Null | 6.8 折<br>`XMAS2026`<br>所有套餐可用<br>1.10 前有效<br><br>7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
 | 2023.09.12 | 🟨<br>[M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
@@ -184,7 +184,7 @@
 | 2025.03.07 | [ofoNET](https://ofotw.org/#/register?code=q3kx6Xt9)<br>`*AX` | 中转 | 1 | 12.87 / 150 GB | Null | Null | Null |
 | 2025.03.18 | [良心云](https://xn--9kqz23b19z.com/#/register?code=61Ysg3dm) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 21.00 / 1000 GB | Null | Null |
 | 2026.03.06 | [卡皮巴拉](https://www.kapi-net.com/register?code=ajPrEws2)<br>`*A`<br>📜 | 直连 | 0.2 & 1 | 12.90 / 80 GB | 49.80 / 150 GB | Null | Null |
-| 2026.03.16 | [念云](https://xnyun.wiki/#/register?code=XolDyb7C)<br>📜 | 中转 | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.6 折<br>`1212`<br>月付，季付套餐可用<br>12.25 前有效 |
+| 2026.03.16 | [念云](https://xnyun.wiki/#/register?code=XolDyb7C)<br>📜 | 中转 | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.5 折<br>`Snow2027`<br>月付，季付套餐可用<br>1.1 前有效<br><br>9.3 折<br>`Frost2027`<br>不限时套餐可用<br>限量 50 份 |
 | 2026.05.01 | [happy猫](https://aaa.happymao.cat/#/register?code=jj7YELQj)<br>`*A`<br>🔥🔥<br>📜 | 中转 | 1 | 9.90 / 200 GB | 19.90 / 200 GB | Null | Null |
 
 📜 附加说明：
