@@ -19,8 +19,6 @@
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🗓️ 2026.12.01 🗓️ 从 10 月底开始，GFW 封锁的力度和频率变得格外强，当时恰逢五中全会，因此多数人猜测可能与该会议有关，然而直至 11 月中旬的 APEC 峰会结束之后，情况仍旧没有改善，因此我认为可将这种强度视为常态化了，或者说，当作是墙的又一次迭代进化。但没必要太紧张，毕竟墙会不断升级本就是意料之中的。只要路没堵死，就没什么大不了的。<br>
 </details>
 
- - 🗓️ 2026.12.15 🗓️ `M78星云` 近期速度较慢，暂不推荐购买或续费。此通知将于恢复后删除。
-
 ---
 
 📢 **次要通知**：此部分主要用于存放“相对不太重要”但又需要“长期保留”的通知，以减少其对“重要通知”的干扰。
@@ -177,7 +175,7 @@
 | 2022.12.07 | [一分机场](https://xn--4gqx1hgtfdmt.com/#/register?code=ziP4woeh) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 19.88 / 1000 GB | Null | 8 折<br>`New Year's Day Welfare Shopping`<br>所有套餐可用<br>1.5 前有效 |
 | 2023.02.03 | [自由猫](https://us.freecat.cloud/register?code=8S3V1vsr)<br>🔒 | 中转 | 1 | 12.00 / 100 GB | 65.00 / 500 GB | Null | 8 折<br>`FREECAT`<br>所有套餐可用<br>限用一次<br>长期有效 |
 | 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A` | 中转 | 1 | 20.00 / 200 GB | 40.00 / 210 GB | Null | 6.8 折<br>`XMAS2026`<br>所有套餐可用<br>1.10 前有效<br><br>7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
-| 2023.09.12 | 🟨<br>[M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
+| 2023.09.12 | [M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
 | 2024.03.01 | [兔兔云](https://www.tutuyun.uk/auth/register?code=QKEtXiLs) | 中转 | 1 | 11.88 / 140 GB | 18.00 / 60 GB | 12 hours | Null |
 | 2024.07.18 | [FlyBit](https://flybit.vip/register?code=HpHWTZX1)<br>`*A` | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
 | 2024.12.02 | [飞喵云](https://www.fmyun.top/#/register?code=P0x5UOU4)<br>`*A` | 中转 | 0.5 & 1 | 9.88 / 100 GB | 25.00 / 100 GB | Null | 75 折<br>`FESTIVE2026`<br>所有套餐可用<br>1.2 前有效 |
