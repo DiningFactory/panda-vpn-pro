@@ -186,6 +186,7 @@
 | 2026.03.06 | [卡皮巴拉](https://www.kapi-net.com/register?code=ajPrEws2)<br>`*A`<br>📜 | 直连 | 0.2 & 1 | 12.90 / 80 GB | 49.80 / 150 GB | Null | Null |
 | 2026.03.16 | [念云](https://xnyun.wiki/#/register?code=XolDyb7C)<br>📜 | 中转 | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.5 折<br>`Snow2027`<br>月付，季付套餐可用<br>1.1 前有效<br><br>9.3 折<br>`Frost2027`<br>不限时套餐可用<br>限量 50 份 |
 | 2026.05.01 | [happy猫](https://aaa.happymao.cat/#/register?code=jj7YELQj)<br>`*A`<br>🔥🔥<br>📜 | 中转 | 1 | 9.90 / 200 GB | 19.90 / 200 GB | Null | Null |
+| 2026.10.26 | [RonanCat](https://ronancat.com/r/npmsrade) | 直连 | 0.01 & 1 | 6.66 / 100 GB | 29.99 / 100 GB | Null | 免费<br>`LASTSUPPER2026`<br>公益套餐可用<br>限量 200 份<br><br> 9 折<br>`BYE2026`<br>所有套餐可用<br>1.3 前有效 |
 
 📜 附加说明：
 
