@@ -180,7 +180,7 @@
 | 2024.07.18 | [FlyBit](https://flybit.vip/register?code=HpHWTZX1)<br>`*A` | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
 | 2024.12.02 | [飞喵云](https://www.fmyun.top/#/register?code=P0x5UOU4)<br>`*A` | 中转 | 0.5 & 1 | 9.88 / 100 GB | 25.00 / 100 GB | Null | 75 折<br>`FESTIVE2026`<br>所有套餐可用<br>1.2 前有效 |
 | 2025.03.07 | [ofoNET](https://ofotw.org/#/register?code=q3kx6Xt9)<br>`*AX` | 中转 | 1 | 12.87 / 150 GB | Null | Null | Null |
-| 2025.03.18 | [良心云](https://xn--9kqz23b19z.com/#/register?code=61Ysg3dm) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 21.00 / 1000 GB | Null | Null |
+| 2025.03.18 | [良心云](https://xn--9kqz23b19z.com/#/register?code=61Ysg3dm) | 直连 | 0.1 & 1 | 2.00 / 100 GB | 21.00 / 1000 GB | Null | 7 折<br>`元旦LXY`<br>所有套餐可用<br>1.2 前有效 |
 | 2026.03.06 | [卡皮巴拉](https://www.kapi-net.com/register?code=ajPrEws2)<br>`*A`<br>📜 | 直连 | 0.2 & 1 | 12.90 / 80 GB | 49.80 / 150 GB | Null | Null |
 | 2026.03.16 | [念云](https://xnyun.wiki/#/register?code=XolDyb7C)<br>📜 | 中转 | 1 | 12.00 / 150 GB | 89.00 / 1000 GB | Null | 8.5 折<br>`Snow2027`<br>月付，季付套餐可用<br>1.1 前有效<br><br>9.3 折<br>`Frost2027`<br>不限时套餐可用<br>限量 50 份 |
 | 2026.05.01 | [happy猫](https://aaa.happymao.cat/#/register?code=jj7YELQj)<br>`*A`<br>🔥🔥<br>📜 | 中转 | 1 | 9.90 / 200 GB | 19.90 / 200 GB | Null | Null |
