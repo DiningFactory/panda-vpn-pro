@@ -176,7 +176,7 @@
 | 2023.02.03 | [自由猫](https://us.freecat.cloud/register?code=8S3V1vsr)<br>🔒 | 中转 | 1 | 12.00 / 100 GB | 65.00 / 500 GB | Null | 8 折<br>`FREECAT`<br>所有套餐可用<br>限用一次<br>长期有效 |
 | 2023.07.01 | [蜂窝云](https://api.fwcloud.life/auth/register?code=DZzGx5)<br>`A` | 中转 | 1 | 20.00 / 200 GB | 40.00 / 210 GB | Null | 6.8 折<br>`XMAS2026`<br>所有套餐可用<br>1.10 前有效<br><br>7 折<br>`IEPLerror`<br>所有套餐可用<br>长期有效 |
 | 2023.09.12 | [M78星云](https://m78star.cloud/#/register?code=7IWr2dOP)<br>🔒<br>📜 | 中转 | 1 |  12.80 / 150 GB | 99.00 / 300 GB | Null | Null |
-| 2024.03.01 | [兔兔云](https://www.tutuyun.uk/auth/register?code=QKEtXiLs) | 中转 | 1 | 11.88 / 140 GB | 18.00 / 60 GB | 12 hours | Null |
+| 2024.03.01 | [兔兔云](https://www.tutuyun.uk/auth/register?code=QKEtXiLs)<br>📜 | 中转 | 1 | 11.88 / 140 GB | 18.00 / 60 GB | 12 hours | Null |
 | 2024.07.18 | [FlyBit](https://flybit.vip/register?code=HpHWTZX1)<br>`*A` | 中转 | 1 | 15.00 / 128 GB | 36.00 / 128 GB | 2 GB | 9 折<br>`flybit`<br>所有套餐可用<br>长期有效 |
 | 2024.12.02 | [飞喵云](https://www.fmyun.top/#/register?code=P0x5UOU4)<br>`*A` | 中转 | 0.5 & 1 | 9.88 / 100 GB | 25.00 / 100 GB | Null | 75 折<br>`FESTIVE2026`<br>所有套餐可用<br>1.2 前有效 |
 | 2025.03.07 | [ofoNET](https://ofotw.org/#/register?code=q3kx6Xt9)<br>`*AX` | 中转 | 1 | 12.87 / 150 GB | Null | Null | Null |
@@ -190,6 +190,8 @@
 
 - M78星云：
      - 目前订阅链接依然能导入少量节点，但大概率完全不可用或体验较差。若想购买该机场，只推荐使用其客户端。
+- 兔兔云：
+     - 对安卓代理软件 `NekoBox` 适配不佳，导入订阅后会出现“导入成功，但没有节点”的问题。如若不想使用官方客户端或其他代理软件，则不建议购买该机场。
 - 卡皮巴拉：
      - 刚购买时，只能获取到少量节点（类似所谓“内鬼组”），大约使用 3 天后才能获取到所有节点。注：必须是正常使用，纯闲置大概率仍会待在内鬼组。如果想将其作为备用机场，建议先用一段时间，等获取到所有节点后再闲置。但是，脱离内鬼组后，如果闲置时间过长，也许会再次被分配到内鬼组。（注：这点只是我个人的猜测，具体策略不得而知。毕竟，机场主不可能公开防内鬼策略，否则就没有效果了）。介意者勿买。
 - 念云：
